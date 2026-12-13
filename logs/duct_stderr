@@ -1,0 +1,51 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:06:12,751 [    INFO] Validating 19 files
+2026-12-13 04:06:25,454 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:06:26,317 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:06:26,514 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:06:26,880 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:06:27,158 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:06:27,182 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:06:27,713 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:06:28,239 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:11:03,790 [    INFO] [1/19] sub-17797/sub-17797_ses-9-scan-4_behavior+image+ophys.nwb: 7 issues
+2026-12-13 04:11:07,351 [    INFO] [2/19] sub-17797/sub-17797_ses-5-scan-6_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:11:07,868 [    INFO] [3/19] sub-17797/sub-17797_ses-4-scan-9_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:11:09,503 [    INFO] [4/19] sub-17797/sub-17797_ses-8-scan-7_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:11:11,092 [    INFO] [5/19] sub-17797/sub-17797_ses-7-scan-5_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:11:11,337 [    INFO] [6/19] sub-17797/sub-17797_ses-6-scan-7_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:11:12,472 [    INFO] [7/19] sub-17797/sub-17797_ses-5-scan-3_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:11:14,079 [    INFO] [8/19] sub-17797/sub-17797_ses-7-scan-4_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:15:52,121 [    INFO] [9/19] sub-17797/sub-17797_ses-6-scan-6_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:15:56,538 [    INFO] [10/19] sub-17797/sub-17797_ses-9-scan-3_behavior+image+ophys.nwb: 7 issues
+2026-12-13 04:15:59,146 [    INFO] [11/19] sub-17797/sub-17797_ses-9-scan-6_behavior+image+ophys.nwb: 5 issues
+2026-12-13 04:16:00,239 [    INFO] [12/19] sub-17797/sub-17797_ses-7-scan-3_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:16:04,950 [    INFO] [13/19] sub-17797/sub-17797_ses-8-scan-5_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:16:07,711 [    INFO] [14/19] sub-17797/sub-17797_ses-4-scan-10_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:16:07,877 [    INFO] [15/19] sub-17797/sub-17797_ses-5-scan-7_behavior+image+ophys.nwb: 10 issues
+2026-12-13 04:16:08,027 [    INFO] [16/19] sub-17797/sub-17797_ses-6-scan-2_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:20:38,990 [    INFO] [17/19] sub-17797/sub-17797_ses-4-scan-7_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:20:48,884 [    INFO] [18/19] sub-17797/sub-17797_ses-8-scan-9_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:20:52,106 [    INFO] [19/19] sub-17797/sub-17797_ses-6-scan-4_behavior+image+ophys.nwb: 9 issues
+2026-12-13 04:20:53,246 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 183
+By severity:
+  WARNING: 164
+  INFO: 19
+By validator:
+  nwbinspector: 164
+  dandi: 19
+By standard:
+  N/A: 164
+  DANDI-LAYOUT: 19
+2026-12-13 04:20:53,247 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.06.10Z-4088.log
+2026-12-13 04:20:53,826 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.20.53Z-11072.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
